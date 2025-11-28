@@ -1,5 +1,5 @@
 [project]
-name = "toolfront"
+name = "iflow-mcp_toolfront"
 version = "0.4.1"
 description = "Build AI applications in Markdown."
 readme = "README.md"
